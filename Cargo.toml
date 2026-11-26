@@ -6,7 +6,6 @@ edition = "2018"
 description = "Constant-time Base64, Base32, and hex encoding and decoding, with URL-safe Base64 and no_std support."
 keywords = ["base64", "base32", "hex", "constant-time", "no-std"]
 license = "MIT"
-homepage = "https://github.com/jedisct1/rust-ct-codecs"
 repository = "https://github.com/jedisct1/rust-ct-codecs"
 categories = ["no-std", "cryptography", "encoding"]
 readme = "README.md"
